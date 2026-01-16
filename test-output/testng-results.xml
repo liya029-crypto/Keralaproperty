@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-05T12:22:12 IST" name="Suite" finished-at="2025-12-05T12:22:24 IST" duration-ms="12257">
+    <groups>
+    </groups>
+    <test started-at="2025-12-05T12:22:12 IST" name="Test" finished-at="2025-12-05T12:22:24 IST" duration-ms="12257">
+      <class name="testpkg.AddPropertyTest">
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:15 IST" name="bfrmtd" finished-at="2025-12-05T12:22:15 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="propertyName()[pri:1, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:15 IST" name="propertyName" finished-at="2025-12-05T12:22:16 IST" duration-ms="1150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- propertyName -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="bfrmtd" finished-at="2025-12-05T12:22:16 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="categoryClick()[pri:2, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="categoryClick" finished-at="2025-12-05T12:22:16 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoryClick -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="bfrmtd" finished-at="2025-12-05T12:22:16 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="selectDrp()[pri:3, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="selectDrp" finished-at="2025-12-05T12:22:16 IST" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectDrp -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="bfrmtd" finished-at="2025-12-05T12:22:16 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="districtclick()[pri:4, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:16 IST" name="districtclick" finished-at="2025-12-05T12:22:17 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- districtclick -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:17 IST" name="bfrmtd" finished-at="2025-12-05T12:22:17 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="districtdrpdn()[pri:5, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:17 IST" name="districtdrpdn" finished-at="2025-12-05T12:22:17 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- districtdrpdn -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:17 IST" name="bfrmtd" finished-at="2025-12-05T12:22:17 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="locationClick()[pri:6, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:17 IST" name="locationClick" finished-at="2025-12-05T12:22:18 IST" duration-ms="1368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locationClick -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:18 IST" name="bfrmtd" finished-at="2025-12-05T12:22:18 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="frameMsg()[pri:7, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:18 IST" name="frameMsg" finished-at="2025-12-05T12:22:19 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- frameMsg -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:19 IST" name="bfrmtd" finished-at="2025-12-05T12:22:19 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="fileUploading()[pri:8, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:19 IST" name="fileUploading" finished-at="2025-12-05T12:22:22 IST" duration-ms="3779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fileUploading -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:22 IST" name="bfrmtd" finished-at="2025-12-05T12:22:22 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="countCat()[pri:9, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:22 IST" name="countCat" finished-at="2025-12-05T12:22:23 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countCat -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:23 IST" name="bfrmtd" finished-at="2025-12-05T12:22:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="allDropdown()[pri:10, instance:testpkg.AddPropertyTest@217ed35e]" started-at="2025-12-05T12:22:23 IST" name="allDropdown" finished-at="2025-12-05T12:22:24 IST" duration-ms="1041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- allDropdown -->
+      </class> <!-- testpkg.AddPropertyTest -->
+      <class name="testpkg.HomeTest">
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:13 IST" name="bfrmtd" finished-at="2025-12-05T12:22:13 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="test()[pri:1, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:13 IST" name="test" finished-at="2025-12-05T12:22:13 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:13 IST" name="bfrmtd" finished-at="2025-12-05T12:22:13 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="textverify()[pri:2, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:13 IST" name="textverify" finished-at="2025-12-05T12:22:14 IST" duration-ms="877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textverify -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:14 IST" name="bfrmtd" finished-at="2025-12-05T12:22:14 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="clicking()[pri:3, instance:testpkg.HomeTest@682b2fa]" started-at="2025-12-05T12:22:14 IST" name="clicking" finished-at="2025-12-05T12:22:15 IST" duration-ms="1066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clicking -->
+      </class> <!-- testpkg.HomeTest -->
+      <class name="testpkg.KpLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpkg.KpLoginTest@10683d9d]" started-at="2025-12-05T12:22:04 IST" name="setup" finished-at="2025-12-05T12:22:12 IST" duration-ms="8003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="bfrmtd()[pri:0, instance:testpkg.KpLoginTest@10683d9d]" started-at="2025-12-05T12:22:12 IST" name="bfrmtd" finished-at="2025-12-05T12:22:12 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmtd -->
+        <test-method signature="logintest()[pri:0, instance:testpkg.KpLoginTest@10683d9d]" started-at="2025-12-05T12:22:12 IST" name="logintest" finished-at="2025-12-05T12:22:13 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+      </class> <!-- testpkg.KpLoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
